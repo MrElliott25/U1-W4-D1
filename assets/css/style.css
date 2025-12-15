@@ -1,0 +1,24 @@
+#tombolone {
+  max-width: 80%;
+  margin: auto;
+  text-align: center;
+}
+
+.cella-tombolone {
+  display: inline-block;
+  margin: 5px 10px;
+}
+
+#number-generator {
+  display: block;
+  margin: auto;
+}
+
+.light-up {
+  color: white;
+  background-color: black;
+}
+
+.hidden {
+  display: none;
+}
